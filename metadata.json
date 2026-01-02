@@ -1,0 +1,8 @@
+{
+  "name": "ResiliAid - Disaster Mental Health Support",
+  "description": "A global digital platform for mental health support during climate disasters, offering AI crisis chat, professional connections, and self-help tools.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
